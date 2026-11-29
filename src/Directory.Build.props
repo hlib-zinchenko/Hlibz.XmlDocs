@@ -1,0 +1,31 @@
+<Project>
+
+    <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+    <!--
+        Package validation checks that the packed assemblies expose the same API on every target
+        framework. Once 1.0.0 ships, add <PackageValidationBaselineVersion>1.0.0</...> so a pack
+        also fails on an accidental break against the last release.
+    -->
+    <PropertyGroup>
+        <EnablePackageValidation>true</EnablePackageValidation>
+        <!--
+            XML files are found next to each assembly; in a single-file app assemblies have no
+            location. The analyzer keeps any other use of Assembly.Location from slipping in.
+        -->
+        <EnableSingleFileAnalyzer>true</EnableSingleFileAnalyzer>
+        <!-- Trimming- and AOT-safe; the analyzers keep it so. -->
+        <IsAotCompatible>true</IsAotCompatible>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <!-- Each package's own README (src/<Package>/README.md) is what its nuget.org page shows. -->
+        <None Include="$(MSBuildProjectDirectory)/README.md" Pack="true" PackagePath="\" />
+        <None Include="$(MSBuildThisFileDirectory)../docs/icon.png" Pack="true" PackagePath="\" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <InternalsVisibleTo Include="$(MSBuildProjectName).Tests" />
+    </ItemGroup>
+
+</Project>

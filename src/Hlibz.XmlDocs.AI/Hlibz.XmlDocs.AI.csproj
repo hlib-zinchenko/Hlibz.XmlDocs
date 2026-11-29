@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup Label="NuGet metadata">
+    <PackageId>Hlibz.XmlDocs.AI</PackageId>
+    <Description>XML documentation comments in Microsoft.Extensions.AI JSON schemas, so MCP tool and AI function schemas are described like the OpenAPI document: AIJsonSchemaCreateOptions.WithXmlDocumentation() describes every property and type without a [Description] by its &lt;summary&gt; (Hlibz.XmlDocs), read at runtime, with StyleCop's "Gets or sets" wording removed.</Description>
+    <PackageTags>xml-documentation;xmldoc;mcp;model-context-protocol;ai;json-schema;microsoft-extensions-ai</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hlibz.XmlDocs\Hlibz.XmlDocs.csproj" />
+    <PackageReference Include="Microsoft.Extensions.AI.Abstractions" />
+  </ItemGroup>
+
+</Project>

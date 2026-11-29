@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hlibz.XmlDocs/Hlibz.XmlDocs.csproj" />
+    <Project Path="src/Hlibz.XmlDocs.AI/Hlibz.XmlDocs.AI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Hlibz.XmlDocs.Tests/Hlibz.XmlDocs.Tests.csproj" />
+    <Project Path="tests/Hlibz.XmlDocs.AI.Tests/Hlibz.XmlDocs.AI.Tests.csproj" />
+  </Folder>
+</Solution>

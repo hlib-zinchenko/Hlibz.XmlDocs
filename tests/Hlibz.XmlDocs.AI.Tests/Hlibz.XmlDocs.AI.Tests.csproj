@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!--
+        On, so the tests read their own models' XML file. The summaries on test models are test
+        data, not documentation, so StyleCop's documentation and ordering rules are off.
+    -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;SA1201;SA1402;SA1606;SA1611;SA1615;SA1629;SA1649</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Hlibz.XmlDocs.AI\Hlibz.XmlDocs.AI.csproj" />
+  </ItemGroup>
+
+</Project>
