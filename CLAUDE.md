@@ -17,8 +17,8 @@ Two NuGet packages, released together under one version:
   `[Description]` wins: Microsoft.Extensions.AI writes it before the transform.
 
 The reader was ported out of Hlibz.OpenApi.AspNetCore (`AddXmlDocumentation()`, which now uses
-it) so OpenAPI documents and MCP tool schemas say the same thing; Lighthouse's
-`McpXmlDocumentation` was the MCP copy it replaces. **The text is a contract:** Hlibz.OpenApi's
+it) so OpenAPI documents and MCP tool schemas say the same thing; a real
+project's `McpXmlDocumentation` was the MCP copy it replaces. **The text is a contract:** Hlibz.OpenApi's
 sample documents are committed and checked byte for byte, so a formatting change here is a major
 version and shows up there. Recheck Hlibz.OpenApi's `samples/Atlas.Api/openapi` with a local pack
 before releasing one.
